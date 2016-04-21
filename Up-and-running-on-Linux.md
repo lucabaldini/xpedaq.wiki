@@ -21,3 +21,9 @@ Compile the code
 
     qmake-qt4
     make
+
+At run time you will need to setup some environment
+
+    export XPOL_DAQ_ROOT=$WORK_ROOT/xipe/xpedaq/
+    export XPOL_DAQ_LOG=$XPOL_DAQ_ROOT/log
+    export LD_LIBRARY_PATH=$XPOL_DAQ_ROOT/quickusb-2.15.2/linux/lib/$(uname -m):$LD_LIBRARY_PATH
