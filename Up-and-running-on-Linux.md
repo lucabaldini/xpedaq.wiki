@@ -19,7 +19,11 @@ Clone the repository in your favorite folder
 ### Compiling the code
 In order to compile the code you will first need to create soft links to the specific QuickUsb libraries
 
-    cd quickusb-2.15.2/linux/
+    cd quickusb-2.15.2/linux/lib/$(uname -m)
+    ln -s libquickusb.so.2.15.2 libquickusb.so
+    cd -
+
+and then you're ready for the actual compilation:
 
     qmake-qt4
     make
