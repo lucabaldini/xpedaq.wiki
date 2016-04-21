@@ -1,8 +1,12 @@
 ### Prerequisites
 You will need the Qt 4 libraries as well as the USB development libraries, i.e.
+
     sudo apt-get install qt4-dev-tools libusb-dev
+
 on Debian/Ubuntu and
-    sudo dnf installl qt-devel ibusb-devel
+
+    sudo dnf install qt-devel ibusb-devel
+
 on Fedora/RedHat.
 
 ### Getting the code
