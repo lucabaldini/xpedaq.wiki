@@ -18,3 +18,5 @@ that means that you have to exchange the ssh keys with github. There are detaile
 
 ### Install Mingw and Qt
 
+Start by downloading and installing the open-source Qt installer for Windows with mingw, e.g., https://download.qt.io/archive/qt/4.8/4.8.5/qt-win-opensource-4.8.5-mingw.exe
+
