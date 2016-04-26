@@ -14,4 +14,4 @@ If you get an error message like
     Please make sure you have the correct access rights
     and the repository exists.
 
-that means that you have to exchange the ssh keys with github.
+that means that you have to exchange the ssh keys with github. There are detailed instructions at https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/
