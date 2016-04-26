@@ -5,12 +5,12 @@ You will need the Qt 4 libraries as well as the USB development libraries, i.e.
 
 on Debian/Ubuntu and
 
-    sudo dnf install qt-devel ibusb-devel
+    sudo dnf install qt-devel libusb-devel
 
 on Fedora/RedHat.
 
 ### Getting the code
-Clone the repository in your favorite folder
+Clone the repository in your favourite folder
 
     git clone  git@github.com:lucabaldini/xpedaq.git
 
