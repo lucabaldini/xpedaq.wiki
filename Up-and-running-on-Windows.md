@@ -18,11 +18,17 @@ that means that you have to exchange the ssh keys with github. There are detaile
 
 ### Install Mingw and Qt
 
-Download the MinGw tarball (mind that the MinGw and Qt versions have to match with each other, so if you're unsure just pick the links provided in this page) at http://downloads.sourceforge.net/project/mingw-w64/Toolchains%20targetting%20Win32/Personal%20Builds/mingw-builds/4.8.2/threads-posix/dwarf/i686-4.8.2-release-posix-dwarf-rt_v3-rev3.7z?r=&ts=1461662807&use_mirror=heanet and unpack it at
+Download the MinGw tarball (mind that the MinGw and Qt versions have to match with each other, so if you're unsure just pick the links provided in this page) at http://downloads.sourceforge.net/project/mingw-w64/Toolchains%20targetting%20Win32/Personal%20Builds/mingw-builds/4.8.2/threads-posix/dwarf/i686-4.8.2-release-posix-dwarf-rt_v3-rev3.7z?r=&ts=1461662807&use_mirror=heanet and unpack it in
 
     C:\mingw32
 
 Download and install the open-source Qt installer for Windows with mingw at https://download.qt.io/archive/qt/4.8/4.8.6/qt-opensource-windows-x86-mingw482-4.8.6-1.exe
+
+You will also need to do a minimum of environment setup, namely add to the `PATH` environmental variable the following locations
+
+    C:\Qt\4.8.6\bin
+    C:\mingw32\bin
+
 
 
 
