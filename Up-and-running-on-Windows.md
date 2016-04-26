@@ -29,6 +29,15 @@ You will also need to do a minimum of environment setup, namely add to the `PATH
     C:\Qt\4.8.6\bin
     C:\mingw32\bin
 
+### Compile xpedaq
+
+Open a command prompt (not the Git bash) and do
+
+    qmake.exe
+    make.bat
+
+
+
 
 
 
