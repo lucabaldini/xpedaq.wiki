@@ -31,11 +31,6 @@ You will also need to do a minimum of environment setup, namely add to the `PATH
 
 ### Compile xpedaq
 
-If this is a fresh installation you do have to export the names from the Windows dll so that the library can be linked using the MinGw linker. Open a command prompt (not the Git bash) and do
-
-    cd clone_folder\quickusb-2.15.2\windows
-    exportDllNames.bat
-
 Then run `qmake` and compile
 
     qmake.exe
