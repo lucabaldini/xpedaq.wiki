@@ -1,4 +1,4 @@
-
+IMPORTANT: in order to run the DAQ you will need the correct version of the QuickUsb library installed on the machine. (If you see a `0xc00007b` error popping up while trying to start the main GUI this is probably the issue.)
 
 ### Clone the repository
 
