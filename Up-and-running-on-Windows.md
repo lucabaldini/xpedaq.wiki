@@ -2,11 +2,11 @@ IMPORTANT: in order to run the DAQ you will need the correct version of the Quic
 
 ### Download a tag (user)
 
-You can download a compressed archive with your favourite version of xpedaq at https://github.com/lucabaldini/xpedaq/releases
+You can download a compressed archive with your favourite version of xpedaq at https://github.com/lucabaldini/xpedaq/releases (if you are not planning on developing the code this is the simplest---go ahead and skip the next section).
 
 ### Clone the repository (developer)
 
-You will need the Git version control system. Download the git installer from https://git-scm.com/ and run it. (The default choiches should be ok.)
+In order to be able to participate to the package development (e.g., commit modifications to the code) you will need the Git version control system. Download the git installer from https://git-scm.com/ and run it. (The default choiches should be ok.)
 
 Git comes with a nice shell that can be used to issue Git commands as if you were working under Linux. You start the shell bu selecting `Git->Git bash` in the start menu. `cd` into your favorite folder and 
 
