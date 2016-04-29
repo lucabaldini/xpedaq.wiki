@@ -1,6 +1,10 @@
 IMPORTANT: in order to run the DAQ you will need the correct version of the QuickUsb library installed on the machine. (If you see a `0xc00007b` error popping up while trying to start the main GUI this is probably the issue.)
 
-### Clone the repository
+### Download a tag (user)
+
+You can download a compressed archive with your favourite version of xpedaq at https://github.com/lucabaldini/xpedaq/releases
+
+### Clone the repository (developer)
 
 You will need the Git version control system. Download the git installer from https://git-scm.com/ and run it. (The default choiches should be ok.)
 
