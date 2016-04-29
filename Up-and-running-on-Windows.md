@@ -35,14 +35,14 @@ You will also need to do a minimum of environment setup, namely add to the `PATH
     C:\Qt\4.8.6\bin
     C:\mingw32\bin
 
-### Compile xpedaq
+### Compile and run xpedaq
 
 Then run `qmake` and compile
 
     qmake.exe
     make.bat
 
-
+Assuming that everything goes fine, at this point you should have all the executables in the `bin` subfolder of the package. Before you can actually run any of them, you will have to export the `XPEDAQ_ROOT` environmental variable and have it pointing to the folder where the package is installed.
 
 
 
