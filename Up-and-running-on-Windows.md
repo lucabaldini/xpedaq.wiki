@@ -44,6 +44,6 @@ Then run `qmake` and compile
 
 Assuming that everything goes fine, at this point you should have all the executables in the `bin` subfolder of the package. Before you can actually run any of them, you will have to export the `XPEDAQ_ROOT` environmental variable and have it pointing to the folder where the package is installed.
 
-
+The first time you run the software you will also have to create a copy of `stationId.cfg.sample` into  `stationId.cfg` and edit it by hand.
 
 
