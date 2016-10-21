@@ -30,8 +30,7 @@ and then you're ready for the actual compilation:
 
 At run time you will need to setup some environment
 
-    export XPOL_DAQ_ROOT=path_to_the_parent_folder/xpedaq/
-    export XPOL_DAQ_LOG=$XPOL_DAQ_ROOT/log
-    export LD_LIBRARY_PATH=$XPOL_DAQ_ROOT/quickusb-2.15.2/linux/lib/$(uname -m):$LD_LIBRARY_PATH
+    export XPEDAQ_ROOT=path_to_the_parent_folder/xpedaq/
+    export LD_LIBRARY_PATH=$XPEDAQ_ROOT/quickusb-2.15.2/linux/lib/$(uname -m):$LD_LIBRARY_PATH
 
 (change the `path_to_the_parent_folder` thing according to where you cloned the repository.)
